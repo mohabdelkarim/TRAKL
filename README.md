@@ -5,8 +5,8 @@
 <div align="center">
   <p>
     Habits, money, sleep, tasks, goals, fitness, mood, water, meditation, and more,<br />
-    in one calm app. No account. No cloud. Your data stays on your device.<br />
-    <small>Web preview caveat: finance data is encrypted in the browser with WebCrypto; the key also lives in localStorage. PostHog recording only runs inside an allow-listed preview iframe.</small>
+    in one app. There is no account, and your entries stay on your device.<br />
+    <small>In the web preview, finance data is encrypted with WebCrypto, but the key is kept in localStorage. PostHog recording can start only when the preview runs inside an iframe that passes it a PostHog key.</small>
   </p>
 
   <p>
@@ -32,15 +32,13 @@
 
 ## Why TRAKL
 
-Most trackers force you to juggle five apps, create an account, and sync your life to someone else's server.
+I wanted one app for the things I would otherwise track in several, without an account or a server.
 
-TRAKL is different:
-
-* **One calm dashboard** for habits, money, sleep, tasks, goals, and wellbeing
+* **One dashboard** for habits, money, sleep, tasks and goals
 * **Local first**: tracker entries stay on your phone
-* **No signup**: open the app and start logging today
-* **Clear insights**: Life Score, streaks, weekly reviews, and spending charts
-* **Yours to customize**: build your own trackers when the built-ins are not enough
+* **No signup**: open the app and start logging
+* **Charts and reviews**: Life Score, streaks, weekly review and spending charts
+* **Custom trackers** when the built-in ones are not enough
 
 > [!TIP]
 > Free on [App Store](https://apps.apple.com/gr/app/trakl/id6800000662) and [Google Play](https://play.google.com/store/apps/details?id=trakl.app). Available in **20 languages**, with RTL support (native builds reload after language change; Expo Go needs a manual restart).
@@ -100,33 +98,33 @@ Browse the [screen gallery](#see-it-in-action). Start with Home and Trackers. To
 
 | Tracker | What you get |
 | --- | --- |
-| **Home & Life Score** | One daily pulse across habits, money, sleep, and tasks |
+| **Home & Life Score** | One daily score from your habits, tasks, sleep, goals and budget |
 | **Finance** | Income, expenses, budget ring, category charts |
 | **Habits** | Streaks, check-ins, consistency over time |
 | **Tasks** | List + kanban, due dates, priorities, labels |
 | **Goals** | Deadlines, milestones, progress |
-| **Planner** | Today's focus without spreadsheet chaos |
+| **Planner** | Events for the week |
 | **Sleep** | Bedtime, wake time, 7 night trends |
-| **Fitness** | Workouts that sit next to the rest of your life |
-| **Mood** | Check-ins you can actually stick with |
-| **Water** | Simple daily hydration logging |
-| **Weight** | Progress without another separate app |
+| **Fitness** | Workout log |
+| **Mood** | Mood check-ins |
+| **Water** | Daily water intake |
+| **Weight** | Weight over time |
 | **Meditation** | Sessions, streaks, weekly minutes |
-| **Custom** | Build trackers that fit *your* life |
+| **Custom** | Trackers you define yourself |
 
-Plus local reminders, achievements, weekly review, and CSV/JSON backup you control.
+There are also local reminders, achievements, a weekly review and CSV/JSON export.
 
 <hr />
 
-## Privacy by design
+## Privacy
 
-TRAKL is built so a life tracker never needs a server for your personal entries.
+Your entries are stored on your device. TRAKL has no server for them.
 
 * **On device storage** with Zustand + AsyncStorage
 * **Encrypted finances** via `expo-secure-store` (iOS Keychain / Android Keystore)
 * **No account required** to use the core trackers
 * **No advertising SDKs** in the app or the open source tree
-* **Backup you own**: export and import locally, never auto uploaded
+* **Local backup**: you export and import the file yourself; the app does not upload it
 
 See [SECURITY.md](./SECURITY.md) for disclosure policy and fork configuration.
 
