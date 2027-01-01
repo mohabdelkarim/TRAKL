@@ -92,6 +92,10 @@ Crash reporting via Sentry is optional and opt-in (ADR-007). `@sentry/react-nati
 
 <hr />
 
+## Quick tour
+
+Browse the [screen gallery](#see-it-in-action). Start with Home and Trackers. To explore locally after setup, use `npm run web` and enter sample data.
+
 ## What you can track
 
 | Tracker | What you get |
